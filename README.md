@@ -28,4 +28,4 @@ This project develops a **Predictive Model** using 2020-2024 MLB game data to fo
 ## 🔗 Project Links
 
 * **Live Executable Notebook:** https://colab.research.google.com/drive/1yOGyIdDXXfyBES1FHGIWMP0O7fdYl11W?usp=sharing 
-* **Model Results:** [NBHoF_Model_Results.csv](NBHoF_Model_Results.csv) 
+* **Model Results:** https://github.com/ananyaparibrajak/MLB_Fan_Engagement_Prediction/blob/main/NBHoF_Model_Results_FINAL.csv 
